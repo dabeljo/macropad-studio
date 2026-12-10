@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Swift
+.build/
+
+# built app bundle
+app/dist/
+
+# macOS
+.DS_Store
+
+# tooling caches
+.ruff_cache/
